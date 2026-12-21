@@ -1,5 +1,9 @@
 # HTML · Primera página
 
+`html` · `web-development` · `education`
+
+> Abre index.html y compara la jerarquía del documento con la organización del contenido en el navegador.
+
 Práctica inicial de estructura HTML. El archivo de entrada es [`index.html`](index.html).
 
 ## Abrir
